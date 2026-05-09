@@ -1,0 +1,27 @@
+# Environment and local secrets
+.env
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project-local tooling
+.claude/
+
+# Training artifacts and caches
+model/runs/
+dataset/**/cache
+dataset/**/*.cache
+
