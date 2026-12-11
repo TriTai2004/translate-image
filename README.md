@@ -101,8 +101,3 @@ http://127.0.0.1:8000
 - `POST /ocr-test/` - test OCR tren anh
 - `POST /remove-text/` - xoa/khoi phuc text trong anh
 
-## Luu y
-
-- File `model/best.pt` dang duoc backend dung truc tiep de detect bong bong thoai.
-- Thu muc `model/runs/` va cac file cache huan luyen khong nen dua len GitHub.
-- Neu ban muon, minh co the tiep tuc viet them `LICENSE`, `CONTRIBUTING.md`, hoac chinh README thanh ban chuyen nghiep hon cho GitHub.
